@@ -1,7 +1,7 @@
 ### Login
 
 - **Nhập username, password**
-- **Tài khoản có sẵn là:** 
+- **Tài khoản có sẵn** 
   - **eric - 123**
 - **Click "Register new account" để chuyển đến trang tạo tài khoản mới**  
 
