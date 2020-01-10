@@ -1,7 +1,7 @@
 # [Home](https://github.com/badungphan99/SE03-Group03/wiki)
  - [Login](https://github.com/badungphan99/SE03-Group03/wiki/Login)
  - [Sign up](https://github.com/badungphan99/SE03-Group03/wiki/Sign-Up)
- - [Course]()
+ - [Course](https://github.com/badungphan99/SE03-Group03/wiki/Course)
  - [Lesson](https://github.com/badungphan99/SE03-Group03/wiki/Lesson)
 
 # Hướng dẫn
