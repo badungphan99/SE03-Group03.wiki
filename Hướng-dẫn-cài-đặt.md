@@ -8,4 +8,4 @@ https://docs.docker.com/compose/install/
 - hoặc sử dụng file install.sh được mình viết sẵn
 # 2. Cài đặt trang web
 `bash startup.sh`
- Bây giờ trang weh của bạn đã sẵn sàng hoạt động, và có một số user có sẵn như (eric:123)
+ Bây giờ trang web của bạn đã sẵn sàng hoạt động, và có một số user có sẵn như (eric:123)
